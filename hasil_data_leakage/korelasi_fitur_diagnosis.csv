@@ -1,0 +1,7 @@
+Feature,Correlation_with_Diagnosis_Code
+Medication_Count,-0.08476279391110914
+Hospitalizations_Last_Year,-0.03225650960209377
+Hoehn_Yahr_Stage,0.7438875488021008
+UPDRS_Score,0.6872171851735017
+ALSFRS_R_Score,0.3371792564931996
+CDR_Score,-0.08594284986811516

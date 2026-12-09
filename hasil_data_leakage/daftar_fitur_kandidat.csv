@@ -1,0 +1,9 @@
+Feature,Available,Data_Type,Missing_Values,Unique_Values,Constant,Initial_Reason
+Disease_Stage,True,str,7500,3,False,Tahapan penyakit yang mungkin baru diketahui setelah diagnosis ditetapkan.
+Disease_Severity,True,str,0,4,False,Tingkat keparahan penyakit yang mungkin berkaitan langsung dengan diagnosis.
+Medication_Count,True,int64,0,11,False,Jumlah obat yang digunakan dan berpotensi mencerminkan penanganan setelah diagnosis.
+Hospitalizations_Last_Year,True,int64,0,3,False,Jumlah rawat inap yang mungkin dipengaruhi oleh kondisi atau penanganan penyakit.
+Hoehn_Yahr_Stage,True,float64,0,6,False,Skala tahapan klinis yang secara khusus berkaitan dengan penyakit Parkinson.
+UPDRS_Score,True,int64,0,107,False,Skor pemeriksaan yang berkaitan dengan gejala dan tingkat keparahan Parkinson.
+ALSFRS_R_Score,True,int64,0,47,False,Skor fungsi yang secara khusus berkaitan dengan kondisi ALS.
+CDR_Score,True,float64,0,5,False,Skor penilaian tingkat gangguan kognitif.
